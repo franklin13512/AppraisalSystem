@@ -1,0 +1,6 @@
+D:\source\repos\first\AppraisalSystem\AppraisalSystemUtility\bin\Debug\AppraisalSystemUtility.dll
+D:\source\repos\first\AppraisalSystem\AppraisalSystemUtility\bin\Debug\AppraisalSystemUtility.pdb
+D:\source\repos\first\AppraisalSystem\AppraisalSystemUtility\obj\Debug\AppraisalSystemUtility.csproj.AssemblyReference.cache
+D:\source\repos\first\AppraisalSystem\AppraisalSystemUtility\obj\Debug\AppraisalSystemUtility.csproj.CoreCompileInputs.cache
+D:\source\repos\first\AppraisalSystem\AppraisalSystemUtility\obj\Debug\AppraisalSystemUtility.dll
+D:\source\repos\first\AppraisalSystem\AppraisalSystemUtility\obj\Debug\AppraisalSystemUtility.pdb
